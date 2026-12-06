@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.aws/
+*.zip
+/grading_results_*.png
+/runtime_invocation_*.png
+/xray_service_map.png
+/starter/agentcore/agentcore.json
+/starter/agentcore/aws-targets.json
+/.publish/
