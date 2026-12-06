@@ -32,6 +32,7 @@ customer-facing responses.
 -   [Testing and evaluation](#testing-and-evaluation)
 -   [Security and limitations](#security-and-limitations)
 -   [Cleanup](#cleanup)
+-   [Documentation](#documentation)
 -   [Acknowledgements](#acknowledgements)
 
 ## Overview
